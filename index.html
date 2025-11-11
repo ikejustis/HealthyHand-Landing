@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthyHand | Discover Houston's Wellness Community</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend+Deca:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/vanta@latest/dist/vanta.dots.min.js"></script>
+    <style>
+        body {
+            font-family: 'Lexend Deca', sans-serif;
+            letter-spacing: -0.05em;
+        }
+        .text-primary {
+            color: #1f5721;
+        }
+        .bg-primary {
+            background-color: #72C975;
+        }
+        .hover\:bg-primary-dark:hover {
+            background-color: #5aab5d;
+        }
+        .border-primary {
+            border-color: #72C975;
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-fadeInUp {
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        .delay-100 {
+            animation-delay: 0.1s;
+        }
+        .delay-200 {
+            animation-delay: 0.2s;
+        }
+        .delay-300 {
+            animation-delay: 0.3s;
+        }
+    </style>
+</head>
+<body class="bg-white text-gray-900">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm py-4 sticky top-0 z-50">
+        <div class="container mx-auto px-4 flex justify-between items-center">
+            <div class="flex items-center">
+                <img src="Group 458.png" alt="HealthyHand Logo" class="h-10">
+</div>
+            <div class="hidden md:flex items-center flex-grow justify-center space-x-8">
+                <a href="index.html" class="text-gray-700 hover:text-primary font-medium px-2">Home</a>
+                <a href="#how-it-works" class="text-gray-700 hover:text-primary font-medium px-2">How It Works</a>
+                <a href="healthy-tix.html" class="text-gray-700 hover:text-primary font-medium px-2">HealthyRewards</a>
+                <a href="business.html" class="text-gray-700 hover:text-primary font-medium px-2">For Businesses</a>
+</div>
+            <div class="hidden md:block">
+                <a href="#waitlist" class="bg-primary hover:bg-primary-dark text-white font-semibold py-2 px-6 rounded-full text-sm transition duration-300 transform hover:scale-105">
+                    Join Waitlist
+                </a>
+</div>
+<button class="md:hidden">
+                <i data-feather="menu"></i>
+            </button>
+        </div>
+    </nav>
+<!-- Hero Section -->
+    <section class="relative overflow-hidden" id="vanta-bg">
+        <div class="container mx-auto px-4 py-20 md:py-32 flex flex-col md:flex-row items-center">
+            <div class="md:w-1/2 mb-12 md:mb-0 animate-fadeInUp">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold text-primary mb-6 leading-tight">
+                        <span>Find Healthy Choices <span class="bg-primary text-white px-2">Near You</span></span>
+                    </h1>
+                <p class="text-lg md:text-xl text-gray-700 mb-8 max-w-lg">
+                    Discover the best local spots for eating well, moving often, and living balanced in your community — all in one app designed to make healthy living simple and rewarding.
+</p>
+<div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="#waitlist" class="bg-primary hover:bg-primary-dark text-white font-semibold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 shadow-md">
+                        Join the Waitlist
+                    </a>
+<a href="learn-more.html" class="border-2 border-primary text-primary font-semibold py-3 px-8 rounded-full transition duration-300 transform hover:scale-105 hover:bg-primary hover:text-white">
+                        Learn More
+                    </a>
+</div>
+            </div>
+            <div class="md:w-1/2 flex justify-center animate-fadeInUp delay-100">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-primary rounded-3xl opacity-20 blur-lg"></div>
+                    <img src="HealthyHand Highlight.png" alt="HealthyHand App Mockup" class="relative rounded-2xl shadow-2xl max-w-xs md:max-w-md">
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="py-16 md:py-24 bg-white" id="wellness-companion">
+    <div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-fadeInUp" style="margin-top: 2rem;">
+<h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">Your Local Wellness Companion</h2>
+                <p class="text-gray-600 max-w-3xl mx-auto text-lg">
+                HealthyHand connects you with nearby wellness-focused spots — from cafés and smoothie bars to gyms, yoga studios, and holistic shops in your community. Whether you're looking for a quick post-workout smoothie or a new place to unwind, HealthyHand helps you find it — fast.
+            </p>
+</div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-6">
+            <!-- Healthy Dining -->
+            <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                    <i data-feather="coffee" class="text-primary w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold text-primary mb-2 text-center">Healthy Dining</h3>
+                <p class="text-gray-600 text-center">
+                    Discover local health-forward restaurants and juice bars
+                </p>
+            </div>
+
+            <!-- Fitness & Yoga -->
+            <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                    <i data-feather="activity" class="text-primary w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold text-primary mb-2 text-center">Fitness & Yoga</h3>
+                <p class="text-gray-600 text-center">
+                    Find nearby fitness and yoga studios
+                </p>
+            </div>
+
+            <!-- Wellness Shops -->
+            <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                    <i data-feather="shopping-bag" class="text-primary w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold text-primary mb-2 text-center">Wellness Shops</h3>
+                <p class="text-gray-600 text-center">
+                    Explore wellness shops and services
+                </p>
+            </div>
+
+            <!-- Earn Rewards -->
+            <div class="bg-white p-6 rounded-xl border border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                <div class="bg-primary bg-opacity-10 w-16 h-16 rounded-full flex items-center justify-center mb-4 mx-auto">
+                    <i data-feather="award" class="text-primary w-8 h-8"></i>
+                </div>
+                <h3 class="text-xl font-bold text-primary mb-2 text-center">Earn Rewards</h3>
+                    <p class="text-gray-600 text-center">
+                        Earn HealthyRewards with each visit - the currency for healthy rewards
+</p>
+</div>
+        </div>
+    </div>
+</section>
+
+<section class="py-16 md:py-24 bg-gray-50" id="how-it-works">
+<div class="container mx-auto px-4">
+            <div class="text-center mb-16 animate-fadeInUp">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">How HealthyHand Works</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto">Connecting you to your local wellness community in just 3 simple steps</p>
+</div>
+            
+            <div class="relative">
+                <div class="hidden md:block absolute left-1/2 top-0 h-full w-0.5 bg-primary bg-opacity-20 transform -translate-x-1/2"></div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 md:gap-16">
+                    <!-- Step 1 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition duration-300 animate-fadeInUp delay-100 relative">
+                        <div class="absolute -left-4 md:left-1/2 md:-translate-x-1/2 top-8 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold transform -translate-y-1/2">
+                            1
+                        </div>
+                        <div class="flex flex-col items-center text-center">
+                            <div class="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mb-6">
+                                <i data-feather="search" class="text-primary w-10 h-10"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-primary mb-4">Discover</h3>
+                            <p class="text-gray-600">Find the best healthy restaurants, fitness studios, and farmers markets near you with our curated map.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition duration-300 animate-fadeInUp delay-200 relative">
+                        <div class="absolute -left-4 md:left-1/2 md:-translate-x-1/2 top-8 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold transform -translate-y-1/2">
+                            2
+                        </div>
+                        <div class="flex flex-col items-center text-center">
+                            <div class="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mb-6">
+                                <i data-feather="map-pin" class="text-primary w-10 h-10"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-primary mb-4">Visit</h3>
+                            <p class="text-gray-600">Check in at locations to unlock special offers and earn HealthyPoints for every visit.</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="bg-white p-8 rounded-2xl shadow-sm hover:shadow-md transition duration-300 animate-fadeInUp delay-300 relative">
+                        <div class="absolute -left-4 md:left-1/2 md:-translate-x-1/2 top-8 w-8 h-8 rounded-full bg-primary text-white flex items-center justify-center font-bold transform -translate-y-1/2">
+                            3
+                        </div>
+                        <div class="flex flex-col items-center text-center">
+                            <div class="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center mb-6">
+                                <i data-feather="award" class="text-primary w-10 h-10"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-primary mb-4">Redeem</h3>
+                        <p class="text-gray-600">Exchange your HealthyRewards for discounts, freebies, and exclusive experiences at partner locations. 1 visit = 1 HealthyReward. Redeem 10 HealthyRewards for a free smoothie or 20 for a yoga class!</p>
+</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Rewards Section -->
+    <section class="py-16 md:py-24 bg-white" id="rewards">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">HealthyTix Rewards</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto mb-8">
+                    Earn HealthyTix every time you visit, check in, or make a purchase at participating businesses
+</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+                <!-- Benefit 1 -->
+                <div class="bg-white p-8 rounded-2xl border-2 border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center">
+                            <i data-feather="dollar-sign" class="text-primary w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4 text-center">Discounts</h3>
+                    <p class="text-gray-600 text-center">
+                        Redeem HealthyTix for discounts at your favorite local spots
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="bg-white p-8 rounded-2xl border-2 border-primary shadow-sm hover:shadow-md transition duration-300 transform hover:scale-105">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-primary bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center">
+                            <i data-feather="gift" class="text-primary w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4 text-center">Free Items</h3>
+                    <p class="text-gray-600 text-center">
+                        Earn enough Tix to get free menu items or wellness services
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="bg-white p-8 rounded-2xl border-2 border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center">
+                            <i data-feather="heart" class="text-primary w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4 text-center">Exclusive Experiences</h3>
+                    <p class="text-gray-600 text-center">
+                        Access special wellness events and unique local experiences
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <p class="text-gray-600 mb-6">1 visit = 1 HealthyReward. The currency for healthy rewards!</p>
+                <a href="healthy-tix.html" class="bg-primary hover:bg-primary-dark text-white font-semibold py-3 px-8 rounded-full inline-block transition duration-300 transform hover:scale-105">
+                    Learn About HealthyRewards
+</a>
+            </div>
+</div>
+    </section>
+    <!-- For Businesses Section -->
+    <section class="py-16 md:py-24 bg-gray-50" id="businesses">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-4">For Local Businesses</h2>
+                <p class="text-xl text-gray-700 max-w-3xl mx-auto mb-8">
+                    Join your local wellness network and connect with health-conscious customers
+                </p>
+</div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Benefit 1 -->
+                <div class="bg-white p-8 rounded-2xl border-2 border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center">
+                            <i data-feather="users" class="text-primary w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4 text-center">New Customers</h3>
+                    <p class="text-gray-600 text-center">
+                        Get discovered by thousands of health-conscious locals and visitors
+                    </p>
+                </div>
+
+                <!-- Benefit 2 -->
+                <div class="bg-white p-8 rounded-2xl border-2 border-primary shadow-sm hover:shadow-md transition duration-300 transform hover:scale-105">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-primary bg-opacity-20 w-20 h-20 rounded-full flex items-center justify-center">
+                            <i data-feather="trending-up" class="text-primary w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4 text-center">Increase Visits</h3>
+                    <p class="text-gray-600 text-center">
+                        Boost foot traffic with our rewards program and special promotions
+                    </p>
+                </div>
+
+                <!-- Benefit 3 -->
+                <div class="bg-white p-8 rounded-2xl border-2 border-gray-100 shadow-sm hover:shadow-md transition duration-300">
+                    <div class="flex justify-center mb-6">
+                        <div class="bg-primary bg-opacity-10 w-20 h-20 rounded-full flex items-center justify-center">
+                            <i data-feather="dollar-sign" class="text-primary w-10 h-10"></i>
+                        </div>
+                    </div>
+                    <h3 class="text-2xl font-bold text-primary mb-4 text-center">No Upfront Cost</h3>
+                    <p class="text-gray-600 text-center">
+                        Free to join - we only succeed when you succeed
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="#" class="bg-primary hover:bg-primary-dark text-white font-semibold py-3 px-8 rounded-full inline-block transition duration-300 transform hover:scale-105 mr-4">
+                    Partner With Us
+                </a>
+                <a href="#" class="border-2 border-primary text-primary font-semibold py-3 px-8 rounded-full inline-block transition duration-300 transform hover:scale-105 hover:bg-primary hover:text-white">
+                    Learn More
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+<section class="py-16 md:py-24 bg-white" id="waitlist">
+<div class="container mx-auto px-4">
+            <div class="max-w-3xl mx-auto text-center animate-fadeInUp">
+                <h2 class="text-3xl md:text-4xl font-bold text-primary mb-6">Be the First to Discover a Healthier Way to Live</h2>
+                <p class="text-primary text-opacity-90 mb-8 text-lg">Get early access and be among the first to experience a healthier way to live.</p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-md mx-auto">
+<input type="email" placeholder="Your email address" class="flex-grow px-4 py-3 rounded-full border-2 border-gray-200 focus:outline-none focus:ring-2 focus:ring-primary focus:ring-opacity-50">
+                    <button type="submit" class="bg-white text-primary font-semibold px-6 py-3 rounded-full border-2 border-primary hover:bg-opacity-90 transition duration-300 transform hover:scale-105">
+Join Waitlist
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-white text-gray-900 py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl font-bold text-primary mb-4">HealthyHand</h3>
+                    <p class="text-gray-700 mb-4">Your guide to locally sourced healthy living.</p>
+                    <div class="flex space-x-3">
+                        <a href="#" class="block">
+                            <img src="https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg" alt="Download on the App Store" class="h-10">
+                        </a>
+                        <a href="#" class="block">
+                            <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="h-10">
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Explore</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-600 hover:text-primary transition">Home</a></li>
+                        <li><a href="index.html#how-it-works" class="text-gray-600 hover:text-primary transition">How It Works</a></li>
+                        <li><a href="healthy-tix.html" class="text-gray-600 hover:text-primary transition">HealthyRewards</a></li>
+                        <li><a href="business.html" class="text-gray-600 hover:text-primary transition">For Businesses</a></li>
+                    </ul>
+</div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Businesses</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#" class="text-gray-600 hover:text-primary transition">Partner With Us</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary transition">Benefits</a></li>
+                        <li><a href="#" class="text-gray-600 hover:text-primary transition">Pricing</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-gray-900 mb-4">Connect</h4>
+                    <div class="flex space-x-4 mb-4">
+                        <a href="#" class="text-primary hover:text-primary-dark transition">
+                            <i data-feather="facebook" fill="#72C975"></i>
+                        </a>
+                        <a href="#" class="text-primary hover:text-primary-dark transition">
+                            <i data-feather="instagram" fill="#72C975"></i>
+                        </a>
+                        <a href="#" class="text-primary hover:text-primary-dark transition">
+                            <i data-feather="twitter" fill="#72C975"></i>
+                        </a>
+                        <a href="#" class="text-primary hover:text-primary-dark transition">
+                            <i data-feather="linkedin" fill="#72C975"></i>
+                        </a>
+                    </div>
+                    <p class="text-gray-600">hello@healthyhand.com</p>
+                </div>
+            </div>
+            <div class="border-t border-gray-200 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-600 text-sm mb-4 md:mb-0">© 2025 HealthyHand. All rights reserved.</p>
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-600 hover:text-primary text-sm">Privacy Policy</a>
+                    <a href="#" class="text-gray-600 hover:text-primary text-sm">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+<script>
+// Initialize Vanta.js background
+        VANTA.DOTS({
+            el: "#vanta-bg",
+            mouseControls: true,
+            touchControls: true,
+            gyroControls: false,
+            minHeight: 200.00,
+            minWidth: 200.00,
+            scale: 1.00,
+            scaleMobile: 1.00,
+            color: 0x72c975,
+            color2: 0x1f5721,
+            backgroundColor: 0xf8fafc,
+            size: 3.0,
+            spacing: 40.0
+        });
+
+        // Initialize feather icons
+        feather.replace();
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
